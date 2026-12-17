@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Sergei Wallace · AI and data engineer</title>
-<meta name="description" content="Sergei Wallace builds agent systems, harness tooling and data infrastructure. Projects, writing and contact.">
+<title>Sergei Wallace · AI Engineer</title>
+<meta name="description" content="Sergei Wallace is an AI engineer in New York. He builds tools for running and evaluating coding agents and works on AI for clinical research.">
 <meta property="og:title" content="Sergei Wallace">
-<meta property="og:description" content="AI and data engineer. Agent systems, harness engineering, evals.">
+<meta property="og:description" content="Sergei Wallace is an AI engineer in New York. He builds tools for running and evaluating coding agents and works on AI for clinical research.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sergeiwallace.com/">
 <link rel="canonical" href="https://sergeiwallace.com/">
@@ -18,7 +18,7 @@
 <body>
 <header class="wrap">
   <h1>Sergei Wallace</h1>
-  <p class="lede">AI and data engineer in New York. I build agent systems, the harnesses and eval loops around them, and the data infrastructure underneath.</p>
+  <p class="lede">I’m an AI engineer in New York. I work on software for clinical research and build open-source tools for coding agents.</p>
   <nav class="links" aria-label="Profiles">
     <a href="https://www.linkedin.com/in/sergei-wallace">LinkedIn</a>
     <a href="https://github.com/sergeiwallace">GitHub</a>
@@ -28,28 +28,29 @@
 </header>
 <main class="wrap">
   <section>
-    <h2>About</h2>
-    <p>Eight years across data engineering, ML systems and agentic AI, for enterprise clients in pharma, social media and banking. Today I build an enterprise agentic AI platform for drug discovery research, and on my own time I work on tooling for running many AI coding agents in parallel without them stepping on each other.</p>
-    <p>I care about the parts of agent work that decide whether it holds up: source checks on generated documents, blind evaluation, guardrails that fail closed, and loops that measure a change before keeping it.</p>
+    <h2>What I’m working on</h2>
+    <p>At work, I’m evaluating how well AI systems draft clinical study reports. If a draft says a treatment helped a particular group of patients, I want to know exactly which results support that sentence. I’ve also built a drug discovery agent and a service that lets agents query a knowledge graph.</p>
+    <p>On my own time, I run several coding agents in parallel. An agent can write a perfectly good patch in one repository without realizing I’ve already solved the same problem in another.</p>
+    <p>How would the agent know to look there? I’m experimenting with what to put in its instructions, what to save between sessions and what it can find on its own.</p>
   </section>
   <section>
     <h2>Projects</h2>
     <ul class="cards">
-      <li><a href="https://github.com/sergeiware/ai-chassis"><strong>ai-chassis</strong></a><span>A modular agent harness built around Claude Code and Codex: reusable skills, plugins, hooks and scripts for long-running multi-agent workflows.</span></li>
-      <li><a href="https://github.com/sergeiware/ai-cli-utils"><strong>ai-cli-utils</strong></a><span>Session manager for AI coding CLIs. Parallel tmux sessions in isolated git worktrees, guarded restarts and session migration. On PyPI.</span></li>
-      <li><a href="https://github.com/sergeiware/ai-harness-engineering"><strong>ai-harness-engineering</strong></a><span>A wiki and slide collection on agentic workflows and harness engineering, from fundamentals to advanced patterns.</span></li>
-      <li><a href="https://github.com/sergeiware/eval-ratchet"><strong>eval-ratchet</strong></a><span>Eval-driven hill climbing for coding-agent harnesses, with config-driven suites.</span></li>
-      <li><a href="https://github.com/sergeiware/rumen"><strong>rumen</strong></a><span>A feed curation engine that ingests, classifies, dedupes and ranks content into a tailored digest. Web app, MCP and CLI.</span></li>
-      <li><a href="https://github.com/sergeiware/beads-ui"><strong>beads-ui</strong></a><span>Task management for Beads: boards, backlogs, roadmaps and review queues, as a Claude Code TUI mod and a self-hosted web app.</span></li>
-      <li><a href="https://github.com/sergeiware/skills"><strong>skills</strong></a><span>Reusable skills and plugins for agentic workflows across AI clients.</span></li>
-      <li><a href="https://github.com/sergeiware/host-hygiene"><strong>host-hygiene</strong></a><span>Proof-gated cleanup of temp, scratch and cache residue on Linux, macOS and Windows.</span></li>
-      <li><a href="https://github.com/sergeiware/fleet-testkit"><strong>fleet-testkit</strong></a><span>A pytest plugin that makes a test unable to leak a process it started.</span></li>
+      <li><a href="https://github.com/sergeiware/ai-chassis"><strong>ai-chassis</strong></a><span>I use this to share instructions, hooks and plugins across Claude Code and Codex projects.</span></li>
+      <li><a href="https://github.com/sergeiware/ai-cli-utils"><strong>ai-cli-utils</strong></a><span>Starts each coding session in its own Git worktree and lets me pick it up later in tmux.</span></li>
+      <li><a href="https://github.com/sergeiware/ai-harness-engineering"><strong>ai-harness-engineering</strong></a><span>My notes and slides on how to give coding agents context, tools and feedback.</span></li>
+      <li><a href="https://github.com/sergeiware/eval-ratchet"><strong>eval-ratchet</strong></a><span>Runs the same tasks several times before and after a change so I can see which ones got harder for the agent.</span></li>
+      <li><a href="https://github.com/sergeiware/rumen"><strong>rumen</strong></a><span>Ranks articles from my feeds and drafts project ideas I can review alongside the sources.</span></li>
+      <li><a href="https://github.com/sergeiware/beads-ui"><strong>beads-ui</strong></a><span>Lets me check what’s blocked in Beads from inside Claude Code or in a browser.</span></li>
+      <li><a href="https://github.com/sergeiware/skills"><strong>skills</strong></a><span>Instructions and plugins for tasks I repeat across projects.</span></li>
+      <li><a href="https://github.com/sergeiware/host-hygiene"><strong>host-hygiene</strong></a><span>Cleans up temporary files and stray processes. If it can’t tell whether something is still in use, it leaves it alone.</span></li>
+      <li><a href="https://github.com/sergeiware/fleet-testkit"><strong>fleet-testkit</strong></a><span>Gives each test in a pytest suite a temporary home directory and cleans up subprocesses even if a worker crashes.</span></li>
     </ul>
     <p class="more"><a href="https://github.com/orgs/sergeiware/repositories">All public repositories</a></p>
   </section>
   <section>
     <h2>Resume</h2>
-    <p>The current resume is on <a href="https://www.linkedin.com/in/sergei-wallace">LinkedIn</a>. <a href="/resume.pdf">Download the PDF</a> (version 2.2.1, updated 2026-12-15).</p>
+    <p><a href="/resume.pdf">Download my résumé</a> (PDF, December 2026) or <a href="https://www.linkedin.com/in/sergei-wallace">view my work history on LinkedIn</a>.</p>
   </section>
 </main>
 <footer class="wrap"><p>Sergei Wallace · New York · <a href="mailto:sergeipwallace@gmail.com">sergeipwallace@gmail.com</a></p></footer>
